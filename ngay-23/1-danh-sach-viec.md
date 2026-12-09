@@ -25,15 +25,15 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 4 | 4 | 0,5 | 2 | 0,3 | 0,2 | 0,3 | 2,13 | 3 | Tự làm | Ước lượng: nội dung có trích quy chế riêng của trường nên giá trị đặc thù cao; thử trước ở chế độ cán bộ duyệt. |
-| 2 | 5 | 5 | 0,5 | 4 | 0,3 | 0,2 | 0,6 | 1,37 | 7 | Chờ | Câu hỏi phổ biến có thể được mô hình nền xử lý; chỉ xem xét tự trả lời sau khi kho tài liệu và bộ đề đạt cổng, xem lại ngày 30. |
-| 3 | 3 | 5 | 0,5 | 3 | 0,3 | 0,3 | 0,2 | 1,46 | 6 | Tự làm | Chuyển đúng ca nhạy cảm là kiểm soát an toàn cốt lõi; cần người có chuyên môn tiếp nhận. |
-| 4 | 4 | 5 | 0,5 | 3 | 0,4 | 0,4 | 0,1 | 2,22 | 2 | Tự làm | Kho có phiên bản và ngày hiệu lực là dữ liệu riêng, giúp giảm rủi ro trích quy chế cũ. |
-| 5 | 4 | 5 | 0,8 | 3 | 0,2 | 0,2 | 0,1 | 3,04 | 1 | Tự làm | Bộ đề là đầu vào để đo độ đúng và mở cổng cho các việc AI; điểm tự tin 0,8 là ước lượng cần nhóm xác nhận. |
-| 6 | 3 | 4 | 0,5 | 3 | 0,2 | 0,3 | 0,1 | 1,19 | 8 | Chờ | Chạy thử quy mô lớn sau khi có bộ đề và quy trình dữ liệu; xem lại ngày 30 để chốt khả năng thử nghiệm. |
-| 7 | 4 | 5 | 0,5 | 3 | 0,3 | 0,2 | 0,1 | 1,98 | 4 | Tự làm | Phân loại rủi ro và quyền dữ liệu là điều kiện trước Mức 2, không để thứ hạng làm trì hoãn cổng tuân thủ. |
-| 8 | 3 | 4 | 0,5 | 2 | 0,1 | 0,1 | 0,2 | 1,49 | 5 | Tự làm | Cần kiểm chứng nhu cầu và thời gian tiết kiệm trước khi kết luận giá trị kinh tế; các mức hiện là ước lượng. |
-| 9 | 3 | 2 | 0,5 | 3 | 0,3 | 0,2 | 0,9 | 0,34 | 9 | Không làm | Nằm ngoài trọng tâm học vụ và dễ bị mô hình phổ thông thay thế; chỉ cân nhắc lại nếu có bằng chứng nhu cầu riêng. |
+| 1 | | | | | | | | | | | |
+| 2 | | | | | | | | | | | |
+| 3 | | | | | | | | | | | |
+| 4 | | | | | | | | | | | |
+| 5 | | | | | | | | | | | |
+| 6 | | | | | | | | | | | |
+| 7 | | | | | | | | | | | |
+| 8 | | | | | | | | | | | |
+| 9 | | | | | | | | | | | |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: Bộ đề 200 câu có Tác động 5, Công sức 3 và Tự tin 0,8 (ước lượng); đây là điều kiện để đo độ đúng và quyết định có thể mở các mức tự động hay không. Cần xác nhận lại điểm tự tin và độ sẵn sàng với dữ liệu NV0 trước khi chốt.
+- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->

@@ -105,9 +105,9 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Họ và tên: Hà Phan Đại Dương
 - Mã học viên: 2A202604119
 - Lớp: Track 1
-- Nhóm: 888
+- Nhóm: C
 - Thành viên nhóm: Hà Phan Đại Dương; Nguyễn Quang Thành; Lê Quang Linh; Vương Quang Thắng; Lê Quân Bảo
-- Repo làm chung của nhóm: https://github.com/DanielHa01/K5-Track1-Day23-888-AI-Product-Roadmap
+- Repo làm chung của nhóm: https://github.com/DanielHa01/K5-Track1-Day23-2A202604119-HaPhanDaiDuong-AI-Product-Roadmap
 - Sản phẩm AI của nhóm: UniGuide AI, trợ lý giúp sinh viên mới tra cứu thủ tục học vụ từ tài liệu được nhà trường phê duyệt, trả lời kèm nguồn và chuyển câu hỏi thiếu căn cứ cho cán bộ phụ trách.
 
 | Nhiệm vụ | File |
